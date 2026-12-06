@@ -1,0 +1,26 @@
+n,numero,titulo,tipo,classificacao,status,criado_em,janela
+1,6725,fix(ai): give local providers time to load a model before timing out,PR,OPS,Aberta,2026-12-06,C
+2,6724,fix(web): copy visible memo text as plain text by default,PR,OPS,Aberta,2026-12-06,C
+3,6723,fix(attachment): find the motion group siblings of an admin delete,PR,OPS,Aberta,2026-12-06,C
+4,6722,Fix Quick Find intercepting IME candidate navigation,PR,OPS,Aberta,2026-12-06,C
+5,6721,Keep memo export working with invalid attachment media types,PR,OPS,Aberta,2026-12-05,C
+6,6720,memo export failed,Issue,OPS,Aberta,2026-12-05,C
+7,6719,feat(web): allow replying to a specific memo comment,PR,ENG,Fechada,2026-12-05,C
+8,6717,fix(web): allow AI tag suggestions when editing existing memos,PR,OPS,Aberta,2026-12-04,C
+9,6648,chore(i18n): translate usage limits strings to Japanese,PR,ENG,Fechada,2026-11-25,B
+10,6647,Auto Save Memo,Issue,ENG,Aberta,2026-11-25,B
+11,6644,fix(markdown): decode escapes and entities in snippets and heading titles,PR,OPS,Fechada,2026-11-25,B
+12,6643,Memo snippets and titles show markdown escapes and HTML entities literally,Issue,OPS,Fechada,2026-11-25,B
+13,6642,QA Agent: Add generated tests for usememos/memos@main [NOT-READY],PR,ENG,Aberta,2026-11-25,B
+14,6641,ci: enable BuildKit SBOM attestations for Docker images,PR,ENG,Aberta,2026-11-25,B
+15,6640,Support editable Excalidraw attachments with PNG previews,Issue,ENG,Aberta,2026-11-24,B
+16,6635,chore(i18n): translate the remaining English strings in Hebrew,PR,ENG,Fechada,2026-11-24,B
+17,6533,feat: add drawings with @usememos/canvas,PR,ENG,Fechada,2026-11-07,A
+18,6531,feat(web): receive shared content as a PWA Web Share Target,PR,ENG,Aberta,2026-11-07,A
+19,6530,Custom URI links are not clickable,Issue,OPS,Fechada,2026-11-06,A
+20,6529,Selecting multiple photos from Photo picker doesn't inline images into memo body,Issue,OPS,Aberta,2026-11-06,A
+21,6528,feat(web): adopt @usememos/ui as the design system,PR,ENG,Fechada,2026-11-06,A
+22,6527,"Add a ""reblur"" and move the ""unblur"" button to a more fixed position",Issue,ENG,Aberta,2026-11-05,A
+23,6526,fix(web): keep the newer state when two changes to a memo overlap,PR,OPS,Fechada,2026-11-04,A
+24,6525,Quick second change to a memo can leave the page showing the older state,Issue,OPS,Fechada,2026-11-04,A
+25,6524,feat: add automatic focus mode account preference,PR,ENG,Fechada,2026-11-04,A
